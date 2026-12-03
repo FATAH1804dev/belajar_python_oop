@@ -1,0 +1,502 @@
+[
+    {
+        "soal": "1 + 6 = ?",
+        "jawaban": [
+            "9",
+            "8",
+            "7",
+            "6"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "3 + 7 = ?",
+        "jawaban": [
+            "11",
+            "10",
+            "9",
+            "8"
+        ],
+        "jawaban_benar": "10"
+    },
+    {
+        "soal": "9 - 5 = ?",
+        "jawaban": [
+            "3",
+            "6",
+            "5",
+            "4"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "4 + 3 = ?",
+        "jawaban": [
+            "9",
+            "6",
+            "8",
+            "7"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "3 + 3 = ?",
+        "jawaban": [
+            "8",
+            "7",
+            "6",
+            "5"
+        ],
+        "jawaban_benar": "6"
+    },
+    {
+        "soal": "7 + 3 = ?",
+        "jawaban": [
+            "10",
+            "8",
+            "9",
+            "11"
+        ],
+        "jawaban_benar": "10"
+    },
+    {
+        "soal": "9 - 7 = ?",
+        "jawaban": [
+            "1",
+            "4",
+            "3",
+            "2"
+        ],
+        "jawaban_benar": "2"
+    },
+    {
+        "soal": "2 + 6 = ?",
+        "jawaban": [
+            "8",
+            "6",
+            "9",
+            "7"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "4 + 4 = ?",
+        "jawaban": [
+            "7",
+            "8",
+            "6",
+            "9"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "8 - 4 = ?",
+        "jawaban": [
+            "6",
+            "4",
+            "5",
+            "3"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "7 - 2 = ?",
+        "jawaban": [
+            "5",
+            "6",
+            "4",
+            "7"
+        ],
+        "jawaban_benar": "5"
+    },
+    {
+        "soal": "6 - 3 = ?",
+        "jawaban": [
+            "3",
+            "2",
+            "4",
+            "5"
+        ],
+        "jawaban_benar": "3"
+    },
+    {
+        "soal": "1 + 9 = ?",
+        "jawaban": [
+            "8",
+            "10",
+            "9",
+            "11"
+        ],
+        "jawaban_benar": "10"
+    },
+    {
+        "soal": "2 + 4 = ?",
+        "jawaban": [
+            "5",
+            "6",
+            "8",
+            "7"
+        ],
+        "jawaban_benar": "6"
+    },
+    {
+        "soal": "10 - 6 = ?",
+        "jawaban": [
+            "2",
+            "4",
+            "5",
+            "3"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "6 + 2 = ?",
+        "jawaban": [
+            "8",
+            "6",
+            "9",
+            "7"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "8 - 6 = ?",
+        "jawaban": [
+            "3",
+            "2",
+            "1",
+            "4"
+        ],
+        "jawaban_benar": "2"
+    },
+    {
+        "soal": "8 - 7 = ?",
+        "jawaban": [
+            "2",
+            "3",
+            "1",
+            "0"
+        ],
+        "jawaban_benar": "1"
+    },
+    {
+        "soal": "5 + 4 = ?",
+        "jawaban": [
+            "8",
+            "11",
+            "9",
+            "10"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "4 - 2 = ?",
+        "jawaban": [
+            "1",
+            "2",
+            "3",
+            "4"
+        ],
+        "jawaban_benar": "2"
+    },
+    {
+        "soal": "6 - 5 = ?",
+        "jawaban": [
+            "2",
+            "0",
+            "1",
+            "3"
+        ],
+        "jawaban_benar": "1"
+    },
+    {
+        "soal": "1 + 7 = ?",
+        "jawaban": [
+            "6",
+            "7",
+            "9",
+            "8"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "9 - 2 = ?",
+        "jawaban": [
+            "8",
+            "6",
+            "5",
+            "7"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "7 + 2 = ?",
+        "jawaban": [
+            "8",
+            "7",
+            "10",
+            "9"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "5 + 2 = ?",
+        "jawaban": [
+            "7",
+            "9",
+            "6",
+            "8"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "2 + 2 = ?",
+        "jawaban": [
+            "6",
+            "5",
+            "3",
+            "4"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "5 + 1 = ?",
+        "jawaban": [
+            "5",
+            "7",
+            "8",
+            "6"
+        ],
+        "jawaban_benar": "6"
+    },
+    {
+        "soal": "7 + 1 = ?",
+        "jawaban": [
+            "7",
+            "8",
+            "9",
+            "10"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "7 - 4 = ?",
+        "jawaban": [
+            "2",
+            "4",
+            "5",
+            "3"
+        ],
+        "jawaban_benar": "3"
+    },
+    {
+        "soal": "10 - 7 = ?",
+        "jawaban": [
+            "2",
+            "3",
+            "4",
+            "5"
+        ],
+        "jawaban_benar": "3"
+    },
+    {
+        "soal": "3 + 6 = ?",
+        "jawaban": [
+            "8",
+            "7",
+            "9",
+            "10"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "2 + 5 = ?",
+        "jawaban": [
+            "8",
+            "7",
+            "6",
+            "9"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "7 - 3 = ?",
+        "jawaban": [
+            "5",
+            "4",
+            "3",
+            "6"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "6 + 3 = ?",
+        "jawaban": [
+            "10",
+            "8",
+            "9",
+            "7"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "10 - 9 = ?",
+        "jawaban": [
+            "1",
+            "3",
+            "2",
+            "0"
+        ],
+        "jawaban_benar": "1"
+    },
+    {
+        "soal": "6 - 4 = ?",
+        "jawaban": [
+            "4",
+            "3",
+            "1",
+            "2"
+        ],
+        "jawaban_benar": "2"
+    },
+    {
+        "soal": "9 - 4 = ?",
+        "jawaban": [
+            "7",
+            "4",
+            "5",
+            "6"
+        ],
+        "jawaban_benar": "5"
+    },
+    {
+        "soal": "5 - 1 = ?",
+        "jawaban": [
+            "4",
+            "5",
+            "6",
+            "3"
+        ],
+        "jawaban_benar": "4"
+    },
+    {
+        "soal": "4 + 2 = ?",
+        "jawaban": [
+            "6",
+            "7",
+            "5",
+            "8"
+        ],
+        "jawaban_benar": "6"
+    },
+    {
+        "soal": "2 + 3 = ?",
+        "jawaban": [
+            "5",
+            "4",
+            "7",
+            "6"
+        ],
+        "jawaban_benar": "5"
+    },
+    {
+        "soal": "5 - 2 = ?",
+        "jawaban": [
+            "2",
+            "4",
+            "5",
+            "3"
+        ],
+        "jawaban_benar": "3"
+    },
+    {
+        "soal": "10 - 8 = ?",
+        "jawaban": [
+            "4",
+            "1",
+            "3",
+            "2"
+        ],
+        "jawaban_benar": "2"
+    },
+    {
+        "soal": "4 + 5 = ?",
+        "jawaban": [
+            "7",
+            "8",
+            "10",
+            "9"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "9 - 8 = ?",
+        "jawaban": [
+            "0",
+            "2",
+            "3",
+            "1"
+        ],
+        "jawaban_benar": "1"
+    },
+    {
+        "soal": "3 + 2 = ?",
+        "jawaban": [
+            "6",
+            "5",
+            "7",
+            "4"
+        ],
+        "jawaban_benar": "5"
+    },
+    {
+        "soal": "8 + 2 = ?",
+        "jawaban": [
+            "12",
+            "9",
+            "11",
+            "10"
+        ],
+        "jawaban_benar": "10"
+    },
+    {
+        "soal": "8 + 1 = ?",
+        "jawaban": [
+            "9",
+            "10",
+            "7",
+            "8"
+        ],
+        "jawaban_benar": "9"
+    },
+    {
+        "soal": "3 + 5 = ?",
+        "jawaban": [
+            "6",
+            "8",
+            "9",
+            "7"
+        ],
+        "jawaban_benar": "8"
+    },
+    {
+        "soal": "3 + 4 = ?",
+        "jawaban": [
+            "7",
+            "8",
+            "9",
+            "6"
+        ],
+        "jawaban_benar": "7"
+    },
+    {
+        "soal": "8 + 2 = ?",
+        "jawaban": [
+            "9",
+            "8",
+            "10",
+            "11"
+        ],
+        "jawaban_benar": "10"
+    }
+]
